@@ -22,22 +22,25 @@ Smart-Bytes-Club-real-time-object-detection-desktop-application/
 ├── requirements.txt       # Project dependencies
 ├── smartBytesLogo.png     # Club logo displayed in the app header
 └── yolov8n.pt             # YOLOv8n model weights (auto-downloaded if missing)
-
+```
 Quick Start
 1. Clone the Repository
-Bash
+```text
 git clone [https://github.com/dahbi249/Smart-Bytes-Club-real-time-object-detection-desktop-application.git](https://github.com/dahbi249/Smart-Bytes-Club-real-time-object-detection-desktop-application.git)
 cd Smart-Bytes-Club-real-time-object-detection-desktop-application
+```
 2. Install Dependencies
 From the project root directory, run:
 
-Bash
+```text
 pip install -r requirements.txt
+```
 3. Run the Application
 Run from the project root directory (so PROJECT_DIR resolves to the repo root where yolov8n.pt and smartBytesLogo.png live):
 
-Bash
+```text
 python src/webcam.py
+```
 Changing the Camera Index
 If the default camera (0) does not open or selects the wrong camera on your laptop, open src/webcam.py and update cv2.VideoCapture(0) inside DetectionWorker.run():
 
